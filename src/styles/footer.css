@@ -1,0 +1,237 @@
+
+.footer-section {
+  position: relative;
+  padding: 85px 7% 28px;
+  background: var(--color-background);
+  border-top: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.2fr 0.7fr 1fr;
+  gap: 80px;
+  padding-bottom: 65px;
+}
+
+.footer-logo {
+  display: inline-block;
+  color: var(--color-text);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -2px;
+  text-decoration: none;
+}
+
+.footer-logo span {
+  color: var(--color-primary);
+}
+
+.footer-brand > p {
+  max-width: 310px;
+  margin-top: 17px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 27px;
+}
+
+.footer-socials a {
+  display: flex;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-muted);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+  transform: translateY(-4px);
+}
+
+.footer-navigation h3,
+.footer-message h3 {
+  color: var(--color-text);
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.footer-navigation h3 {
+  margin: 8px 0 22px;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.footer-navigation nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px 25px;
+}
+
+.footer-navigation nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--color-muted);
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-navigation nav a svg {
+  opacity: 0;
+  transform: translate(-3px, 3px);
+  transition: all 0.3s ease;
+}
+
+.footer-navigation nav a:hover {
+  color: var(--color-primary);
+}
+
+.footer-navigation nav a:hover svg {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+.footer-message {
+  padding: 25px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+}
+
+.footer-message-icon {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  background: rgba(198, 161, 91, 0.1);
+  border-radius: 12px;
+}
+
+.footer-message h3 {
+  margin-top: 18px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.footer-message p {
+  margin-top: 10px;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.footer-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.footer-contact-link:hover {
+  gap: 13px;
+}
+
+.footer-divider {
+  width: 100%;
+  height: 1px;
+  background: var(--color-border);
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 25px;
+}
+
+.footer-bottom p {
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.footer-bottom p span {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.footer-made {
+  text-align: center;
+}
+
+.footer-top-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-muted);
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-top-link:hover {
+  color: var(--color-primary);
+}
+
+@media (max-width: 950px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+  }
+
+  .footer-message {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-section {
+    padding: 65px 6% 25px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    padding-bottom: 40px;
+  }
+
+  .footer-message {
+    grid-column: auto;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .footer-made {
+    text-align: left;
+  }
+}

@@ -1,0 +1,132 @@
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --color-background: #f8f6f0;
+  --color-surface: #fffdf8;
+  --color-card: #ffffff;
+
+  --color-primary: #795719;
+  --color-primary-hover: #5f4211;
+  --color-secondary: #705c36;
+
+  --color-text: #24231f;
+  --color-muted: #625e55;
+  --color-border: #ddd6c8;
+  --color-pale-blue: #eaf0fc;
+  --color-accent-soft: #f4eddd;
+
+  --color-gold-light: #f5d98b;
+  --color-gold-dark: #795719;
+  --color-orb: #2563eb;
+  --color-orb-light: #72a9ff;
+
+  --shadow-card: 0 12px 32px rgba(63, 48, 21, 0.07);
+  --shadow-gold: 0 8px 24px rgba(133, 99, 36, 0.12);
+
+  --font-body: 'DM Sans', sans-serif;
+  --font-heading: 'Space Grotesk', sans-serif;
+}
+
+:root[data-theme='light'] ::selection {
+  color: #332710;
+  background: #eed69b;
+}
+
+:root[data-theme='light'] :focus-visible {
+  outline: 2px solid #2455a4;
+  outline-offset: 4px;
+}
+
+/* Keep the warm light strongest near the orb. */
+:root[data-theme='light'] .hero {
+  background:
+    radial-gradient(
+      ellipse at 78% 43%,
+      rgba(210, 176, 104, 0.12),
+      transparent 46%
+    ),
+    var(--color-background);
+}
+
+:root[data-theme='light'] .heading-period {
+  color: var(--color-primary);
+}
+
+:root[data-theme='light'] .hero-secondary-button {
+  color: var(--color-text);
+  background: var(--color-surface);
+  border-color: #ad996e;
+}
+
+:root[data-theme='light'] .hero-secondary-button:hover {
+  color: var(--color-primary-hover);
+  background: #f4eddd;
+  border-color: var(--color-primary);
+}
+
+:root[data-theme='light'] .navbar-contact,
+:root[data-theme='light'] .navbar-contact:hover {
+  color: #ffffff;
+}
+
+/* Gold cards are current skills. Blue cards are exploring topics. */
+:root[data-theme='light'] .current-tech {
+  color: #634813;
+  background: #fff8e8;
+  border-color: #d5bd85;
+}
+
+:root[data-theme='light'] .current-tech svg {
+  color: #805d1d;
+}
+
+:root[data-theme='light'] .learning-tech {
+  color: #23477d;
+  background: #eff5ff;
+  border-color: #b7cbea;
+}
+
+:root[data-theme='light'] .learning-tech svg {
+  color: #305fa5;
+}
+
+:root[data-theme='light'] .floating-tech {
+  box-shadow: 0 4px 14px rgba(58, 49, 31, 0.09);
+}
+
+:root[data-theme='light'] .floating-tech:hover {
+  box-shadow: 0 7px 18px rgba(58, 49, 31, 0.14);
+}
+
+/* These labels previously kept their dark-mode text colors. */
+:root[data-theme='light'] .project-technologies span {
+  color: #654b1c;
+  background: #f8f2e5;
+  border-color: #e2d4b8;
+}
+
+:root[data-theme='light'] .project-status,
+:root[data-theme='light'] .education-current {
+  color: #346041;
+}
+
+:root[data-theme='light'] .project-status > span,
+:root[data-theme='light'] .education-current > span {
+  background: #43784f;
+  box-shadow: none;
+}
+
+:root[data-theme='light'] .contact-link-card {
+  background: var(--color-surface);
+}
+
+:root[data-theme='light'] .contact-link-card:hover,
+:root[data-theme='light'] .contact-link-card:focus-visible {
+  background: #faf5e9;
+  border-color: #b49b68;
+}
+
+:root[data-theme='light'] .contact-link-icon {
+  color: var(--color-primary);
+  background: var(--color-accent-soft);
+}

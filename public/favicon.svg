@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Prem Wirle</title>
+  <rect width="64" height="64" rx="14" fill="#090A0E" />
+  <path
+    fill="#D8B66B"
+    fill-rule="evenodd"
+    d="M15 12h17c10 0 16 6 16 15s-6 15-16 15h-8v10h-9V12Zm9 8v14h8c5 0 7-3 7-7s-2-7-7-7h-8Z"
+  />
+  <circle cx="48" cy="48" r="4.5" fill="#F5D98B" />
+</svg>

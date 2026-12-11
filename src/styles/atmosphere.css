@@ -1,0 +1,61 @@
+.portfolio-atmosphere {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.portfolio-atmosphere__corners {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      ellipse at 0% 12%,
+      rgba(198, 161, 91, 0.075) 0%,
+      transparent 43%
+    ),
+    radial-gradient(
+      ellipse at 100% 90%,
+      rgba(185, 144, 69, 0.055) 0%,
+      transparent 40%
+    );
+}
+
+.portfolio-atmosphere__cursor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: clamp(220px, 24vw, 360px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  opacity: 0;
+  background: radial-gradient(
+    circle closest-side,
+    rgba(245, 217, 139, 0.13) 0%,
+    rgba(216, 182, 107, 0.075) 32%,
+    rgba(198, 161, 91, 0.028) 62%,
+    transparent 100%
+  );
+  transition: opacity 180ms ease-out;
+}
+
+.portfolio-atmosphere__cursor[data-visible='true'] {
+  opacity: 1;
+}
+
+:root[data-theme='light'] .portfolio-atmosphere {
+  display: none;
+}
+
+@media (any-hover: none), (prefers-reduced-motion: reduce) {
+  .portfolio-atmosphere__cursor {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .portfolio-atmosphere {
+    display: none;
+  }
+}

@@ -1,0 +1,502 @@
+
+.journey-section {
+  position: relative;
+  padding: 125px 5.5%;
+  overflow: hidden;
+  background: var(--color-background);
+}
+
+.journey-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.journey-heading {
+  max-width: 760px;
+  margin-bottom: 85px;
+}
+
+.journey-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 22px;
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.journey-eyebrow span {
+  width: 30px;
+  height: 2px;
+  background: var(--color-primary);
+}
+
+.journey-heading h2 {
+  margin: 0;
+  color: var(--color-text);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(40px, 5.5vw, 68px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -3px;
+}
+
+.journey-heading h2 span,
+.learning-intro h3 span {
+  color: var(--color-primary);
+}
+
+.journey-heading > p:last-child {
+  max-width: 570px;
+  margin-top: 22px;
+  color: var(--color-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.journey-section-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+  color: var(--color-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.journey-section-label svg {
+  color: var(--color-primary);
+}
+
+.education-timeline-card {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  max-width: 1000px;
+}
+
+.education-timeline-marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.education-marker-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  background: rgba(198, 161, 91, 0.1);
+  border: 1px solid rgba(198, 161, 91, 0.35);
+  border-radius: 14px;
+}
+
+.education-timeline-line {
+  flex: 1;
+  width: 1px;
+  min-height: 260px;
+  margin-top: 15px;
+  background: linear-gradient(
+    to bottom,
+    rgba(198, 161, 91, 0.55),
+    transparent
+  );
+}
+
+.education-content {
+  position: relative;
+  padding: 34px 38px;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+}
+
+.education-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.education-current {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #9DC99C;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.education-current span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #83BE80;
+  box-shadow: 0 0 9px rgba(131, 190, 128, 0.5);
+}
+
+.education-year {
+  padding: 7px 11px;
+  color: var(--color-primary);
+  background: rgba(198, 161, 91, 0.09);
+  border: 1px solid rgba(198, 161, 91, 0.2);
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.education-content h3 {
+  margin: 24px 0 10px;
+  color: var(--color-text);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(24px, 3vw, 35px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.education-content h3 span {
+  color: var(--color-primary);
+}
+
+.education-content h4 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.education-content > p {
+  max-width: 700px;
+  margin: 18px 0 25px;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.education-achievement {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: fit-content;
+  padding: 15px 20px;
+  background: rgba(198, 161, 91, 0.07);
+  border: 1px solid rgba(198, 161, 91, 0.2);
+  border-radius: 9px;
+}
+
+.achievement-icon {
+  display: flex;
+  color: var(--color-primary);
+}
+
+.education-achievement div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.education-achievement span {
+  color: var(--color-muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.education-achievement strong {
+  color: var(--color-primary);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 25px;
+}
+
+.education-achievement small {
+  color: var(--color-muted);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.learning-journey {
+  margin-top: 100px;
+}
+
+.learning-intro {
+  margin-bottom: 35px;
+}
+
+.learning-intro h3 {
+  margin: 0;
+  color: var(--color-text);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.learning-intro > p {
+  max-width: 580px;
+  margin-top: 12px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.learning-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.learning-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 235px;
+  padding: 25px;
+  overflow: hidden;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.learning-card:hover {
+  border-color: rgba(198, 161, 91, 0.5);
+  background: rgba(198, 161, 91, 0.045);
+}
+
+.learning-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.learning-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  background: rgba(198, 161, 91, 0.1);
+  border: 1px solid rgba(198, 161, 91, 0.2);
+  border-radius: 10px;
+}
+
+.learning-card-top > span {
+  color: var(--color-muted);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.learning-category {
+  color: var(--color-primary);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.learning-card h4 {
+  margin: 10px 0;
+  color: var(--color-text);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.learning-card p {
+  margin: 0 0 20px;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.learning-card-line {
+  width: 35px;
+  height: 2px;
+  margin-top: auto;
+  background: var(--color-primary);
+  transition: width 0.3s ease;
+}
+
+.learning-card:hover .learning-card-line {
+  width: 75px;
+}
+
+.journey-quote {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+  padding: 55px 25px;
+  text-align: center;
+  background: linear-gradient(
+    120deg,
+    rgba(198, 161, 91, 0.08),
+    rgba(37, 99, 235, 0.05)
+  );
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+}
+
+.journey-quote > svg {
+  color: var(--color-primary);
+}
+
+.journey-quote p {
+  max-width: 750px;
+  margin: 22px 0;
+  color: var(--color-text);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(20px, 3vw, 29px);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.journey-quote span {
+  color: var(--color-primary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 900px) {
+  .journey-section {
+    padding: 100px 5%;
+  }
+
+  .learning-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .journey-section {
+    padding: 80px 6%;
+  }
+
+  .journey-heading {
+    margin-bottom: 55px;
+  }
+
+  .journey-heading h2 {
+    font-size: clamp(36px, 9vw, 48px);
+    letter-spacing: -2px;
+  }
+
+  .journey-heading > p:last-child {
+    font-size: 13px;
+  }
+
+  .education-timeline-card {
+    grid-template-columns: 38px 1fr;
+    gap: 12px;
+  }
+
+  .education-marker-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .education-marker-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .education-content {
+    padding: 24px 18px;
+  }
+
+  .education-content h3 {
+    font-size: 24px;
+  }
+
+  .education-content h4 {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .education-content > p {
+    font-size: 12px;
+  }
+
+  .education-timeline-line {
+    min-height: 290px;
+  }
+
+  .learning-journey {
+    margin-top: 75px;
+  }
+
+  .learning-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .learning-card {
+    min-height: 205px;
+    padding: 22px;
+  }
+
+  .journey-quote {
+    margin-top: 70px;
+    padding: 40px 20px;
+  }
+}
+
+.semester-results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.journey-beyond {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-top: 35px;
+  padding: 28px;
+  color: var(--color-primary);
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.journey-beyond > svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.journey-beyond h3 {
+  margin: 0 0 9px;
+  color: var(--color-text);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 18px;
+}
+
+.journey-beyond p {
+  max-width: 700px;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .semester-results {
+    flex-direction: column;
+  }
+
+  .journey-beyond {
+    padding: 22px 18px;
+  }
+}
